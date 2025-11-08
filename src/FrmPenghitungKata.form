@@ -155,6 +155,9 @@
       <SubComponents>
         <Component class="javax.swing.JButton" name="btnHitung">
           <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="99" green="99" red="0" type="rgb"/>
+            </Property>
             <Property name="text" type="java.lang.String" value="Hitung"/>
           </Properties>
           <Events>
@@ -163,6 +166,9 @@
         </Component>
         <Component class="javax.swing.JButton" name="btnCari">
           <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="99" green="99" red="0" type="rgb"/>
+            </Property>
             <Property name="text" type="java.lang.String" value="Cari"/>
           </Properties>
           <Events>
@@ -173,6 +179,9 @@
         </Component>
         <Component class="javax.swing.JButton" name="btnSimpan">
           <Properties>
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color blue="99" green="99" red="0" type="rgb"/>
+            </Property>
             <Property name="text" type="java.lang.String" value="Simpan"/>
           </Properties>
           <Events>
@@ -253,7 +262,7 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="lblKarakter">
               <Properties>
-                <Property name="text" type="java.lang.String" value="jLabel3"/>
+                <Property name="text" type="java.lang.String" value="Jumlah Karakter :"/>
               </Properties>
             </Component>
           </SubComponents>
@@ -290,7 +299,7 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="lblKalimat">
               <Properties>
-                <Property name="text" type="java.lang.String" value="jLabel3"/>
+                <Property name="text" type="java.lang.String" value="Jumlah Kalimat :"/>
               </Properties>
             </Component>
           </SubComponents>
@@ -327,7 +336,7 @@
           <SubComponents>
             <Component class="javax.swing.JLabel" name="lblParagraf">
               <Properties>
-                <Property name="text" type="java.lang.String" value="jLabel3"/>
+                <Property name="text" type="java.lang.String" value="Jumlah Paragraf :"/>
               </Properties>
             </Component>
           </SubComponents>
